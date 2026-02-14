@@ -1,0 +1,15 @@
+# Archivos de base de datos (¡Tu DB local se queda en casa!)
+db.sqlite3
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Entorno virtual (si lo tienes en la carpeta)
+venv/
+env/
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
